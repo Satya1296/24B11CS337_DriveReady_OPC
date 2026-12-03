@@ -1,7 +1,7 @@
 # Day 1 — How LLMs work, and your first API call
 
 **Program:** Drive Ready – AI Agents | One Person Company (OPC) Initiative
-**Student:** Karthik Nallakula (24P31A0550)
+**Student:** Patnala Asritha Satya (24B11CS337)
 **Case study:** Sweet Crumbs Home Bakery
 
 ## What Day 1 covered
